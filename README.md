@@ -24,7 +24,7 @@ I’m a family man and dog owner based in Austria. When the screen is off, you�
 
 ### 🔭 Current Projects
 * [SnapFX](https://github.com/Beowolve/SnapFX) - **Modern Docking Framework for JavaFX**  
-  Modular • Lightweight • IDE-style docking • Preparing for Maven Central release
+  Modular • Lightweight • IDE-style docking • Find it on Maven Central
 * [ClassBattle](https://github.com/Beowolve/ClawBattle) - **LLM Benchmark based on CSSBattle targets**
   
 ### ⚙️ Libraries / Tools
